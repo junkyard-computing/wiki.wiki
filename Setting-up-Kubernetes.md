@@ -2,8 +2,8 @@
 
 ## Install Kubernetes
 
-1. Refer to the install_kube.sh script in the [junkyard-autograder] repo(https://github.com/junkyard-computing/junkyard-autograder/blob/main/src/setup/install_kube.sh).
-2. Refer to https://kubernetes.io/docs/setup/production-environment/tools/kubeadm/install-kubeadm/ for more detail.
+1. Refer to the install_kube.sh script in the [junkyard-autograder](https://github.com/junkyard-computing/junkyard-autograder/blob/main/src/setup/install_kube.sh) repo.
+2. Refer to [kubeadm](https://kubernetes.io/docs/setup/production-environment/tools/kubeadm/install-kubeadm/) for more detail.
 
 ## Additional setup
 
